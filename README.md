@@ -1,0 +1,2 @@
+# The ATM Effect
+Open index.html locally, or upload all four files to a GitHub repository and deploy a Render Static Site. Build command: `echo Ready`; publish directory: `.`. No dependencies or API keys. Scientific educational prototype, not validated. PubMed links are topic searches, not individually verified citations. Review with A-T researchers before public institutional use. Anatomy is schematic; cascade stages are conceptual, not chronological. Intervention highlights indicate intended targets, not outcomes.
